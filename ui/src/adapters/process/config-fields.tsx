@@ -34,7 +34,7 @@ export function ProcessConfigFields({
 }: AdapterConfigFieldsProps) {
   return (
     <>
-      <Field label="Command" hint={help.command}>
+      <Field label="명령어" hint={help.command}>
         <DraftInput
           value={
             isCreate
@@ -51,7 +51,7 @@ export function ProcessConfigFields({
           placeholder="e.g. node, python"
         />
       </Field>
-      <Field label="Args (comma-separated)" hint={help.args}>
+      <Field label="인수 (쉼표로 구분)" hint={help.args}>
         <DraftInput
           value={
             isCreate

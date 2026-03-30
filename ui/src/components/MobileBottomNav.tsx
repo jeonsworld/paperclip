@@ -41,14 +41,14 @@ export function MobileBottomNav({ visible }: MobileBottomNavProps) {
 
   const items = useMemo<MobileNavItem[]>(
     () => [
-      { type: "link", to: "/dashboard", label: "Home", icon: House },
-      { type: "link", to: "/issues", label: "Issues", icon: CircleDot },
-      { type: "action", label: "Create", icon: SquarePen, onClick: () => openNewIssue() },
-      { type: "link", to: "/agents/all", label: "Agents", icon: Users },
+      { type: "link", to: "/dashboard", label: "홈", icon: House },
+      { type: "link", to: "/issues", label: "이슈", icon: CircleDot },
+      { type: "action", label: "생성", icon: SquarePen, onClick: () => openNewIssue() },
+      { type: "link", to: "/agents/all", label: "에이전트", icon: Users },
       {
         type: "link",
         to: "/inbox",
-        label: "Inbox",
+        label: "받은함",
         icon: Inbox,
         badge: inboxBadge.inbox,
       },

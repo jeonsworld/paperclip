@@ -1,3 +1,3 @@
-# Tools
+# 도구
 
-(Your tools will go here. Add notes about them as you acquire and use them.)
+(사용 가능한 도구가 여기에 표시됩니다. 도구를 습득하고 사용하면서 메모를 추가하세요.)
